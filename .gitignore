@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+._*
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+dataset/
+water_treatment_speech_dataset.zip
